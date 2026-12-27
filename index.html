@@ -16,6 +16,7 @@
             --card-bg: #ffffff;
             --text-main: #334155;
             --text-light: #64748b;
+            --danger: #dc2626;
         }
 
         * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -276,6 +277,129 @@
             font-weight: 600;
         }
 
+        /* 課程資訊與費用區塊 */
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 16px;
+            margin: 20px 0;
+        }
+        @media(min-width: 600px) { .info-grid { grid-template-columns: 1fr 1fr; } }
+
+        .info-card {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 20px;
+        }
+        .info-card h4 {
+            font-size: 1rem;
+            color: var(--text-light);
+            margin-bottom: 6px;
+        }
+        .info-card p {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .bonus-list {
+            list-style: none;
+            margin: 15px 0;
+            padding: 20px;
+            background: #fffbeb;
+            border: 1px solid #fde68a;
+            border-radius: 12px;
+        }
+        .bonus-list li {
+            padding: 6px 0;
+            font-weight: 600;
+            color: #92400e;
+        }
+
+        .price-box {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            border-radius: 16px;
+            margin: 25px 0;
+            border: 2px solid var(--accent);
+        }
+        .price-original {
+            font-size: 1.15rem;
+            color: #94a3b8;
+            text-decoration: line-through;
+            margin-bottom: 8px;
+        }
+        .price-special {
+            font-size: 2.3rem;
+            font-weight: 900;
+            color: var(--accent);
+        }
+        .price-special span {
+            font-size: 1.1rem;
+            color: white;
+            font-weight: 500;
+        }
+
+        /* 匯款資訊卡片 */
+        .bank-box {
+            background: #f0f9ff;
+            border: 2px solid #bae6fd;
+            border-radius: 12px;
+            padding: 24px;
+            margin: 20px 0;
+        }
+        .bank-box p {
+            font-size: 1.05rem;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #0c4a6e;
+        }
+        .bank-account {
+            font-size: 1.4rem;
+            font-weight: 900;
+            color: var(--primary);
+            letter-spacing: 1px;
+            background: white;
+            display: inline-block;
+            padding: 6px 14px;
+            border-radius: 8px;
+            border: 1px solid #7dd3fc;
+            margin: 6px 0 12px 0;
+        }
+
+        /* 注意事項 */
+        .notice-list {
+            list-style: none;
+            margin: 15px 0;
+        }
+        .notice-list li {
+            padding: 10px 14px;
+            margin-bottom: 8px;
+            background: #f8fafc;
+            border-left: 4px solid #64748b;
+            border-radius: 0 8px 8px 0;
+            font-weight: 500;
+        }
+        .notice-list li.refund-note {
+            border-left-color: var(--danger);
+            background: #fef2f2;
+            color: #991b1b;
+        }
+
+        /* 法律免責聲明 */
+        .disclaimer-box {
+            background: #f1f5f9;
+            border: 1px solid #cbd5e1;
+            border-radius: 12px;
+            padding: 20px;
+            font-size: 0.92rem;
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+
         footer {
             text-align: center;
             padding: 40px 20px;
@@ -295,8 +419,11 @@
             <h1>《查大 MTS 主升段系統》</h1>
             <p>不教明牌｜不靠猜盤｜教你一套能用一輩子的交易系統</p>
             <div class="btn-group">
-                <a href="https://line.me/ti/p/@504gkpdf" target="_blank" class="btn btn-primary">
-                    <i class="fa-solid fa-rocket"></i> 立即搶佔名額，打造你的交易系統
+                <a href="https://reurl.cc/NQZAo5" target="_blank" class="btn btn-primary">
+                    <i class="fa-solid fa-rocket"></i> 立即前往表單報名
+                </a>
+                <a href="https://line.me/ti/p/@504gkpdf" target="_blank" class="btn btn-line">
+                    <i class="fa-brands fa-line"></i> 私訊 LINE@ 諮詢 (@504gkpdf)
                 </a>
             </div>
         </div>
@@ -447,6 +574,83 @@
             </table>
         </section>
 
+        <!-- 課程資訊、費用與匯款方式 -->
+        <section id="register">
+            <h2><i class="fa-solid fa-circle-info" style="color: var(--accent);"></i> 課程資訊與報名費用</h2>
+
+            <div class="info-grid">
+                <div class="info-card">
+                    <h4>📅 活動日期</h4>
+                    <p>正式上線日期：2024/7/1 (一)<br><span style="font-size:0.95rem; color:var(--accent-hover);">即日起～接受報名</span></p>
+                </div>
+                <div class="info-card">
+                    <h4>📺 上課地點</h4>
+                    <p>YouTube 影音平台</p>
+                </div>
+                <div class="info-card">
+                    <h4>⏱ 上課時數</h4>
+                    <p>4 - 6 小時</p>
+                </div>
+                <div class="info-card">
+                    <h4>📘 課程教材</h4>
+                    <p>附：電子講義</p>
+                </div>
+            </div>
+
+            <h3>🎁 報名超值加贈</h3>
+            <ul class="bonus-list">
+                <li>1. 私 LINE 課輔 2 個月（可選擇不加）</li>
+                <li>2. 錄影複訓為開通後 100 天無限次數觀看</li>
+                <li>3. XS 選股原始程式碼（跳空、突破、轉折）</li>
+            </ul>
+
+            <div class="price-box">
+                <div class="price-original">原價：NT$ 16,888 元 新台幣</div>
+                <div class="price-special">特價：NT$ 9,888 <span>元 新台幣</span></div>
+            </div>
+
+            <h3>🏦 匯款資訊與報名流程</h3>
+            <div class="bank-box">
+                <p>銀行：玉山銀行（代碼 808）</p>
+                <div class="bank-account">帳號：0761-968-111636</div>
+                <p style="margin-top: 8px; color: var(--text-main);">
+                    完成匯款後，請提供以下資料回報確認：<br>
+                    1. 銀行帳號後 5 碼<br>
+                    2. 私訊諮詢 ==> 使用 LINE@ (<strong>@504gkpdf</strong>) 傳訊給我
+                </p>
+            </div>
+
+            <div class="btn-group">
+                <a href="https://reurl.cc/NQZAo5" target="_blank" class="btn btn-primary">
+                    <i class="fa-solid fa-pen-to-square"></i> 填寫課程報名表單
+                </a>
+                <a href="https://line.me/ti/p/@504gkpdf" target="_blank" class="btn btn-line">
+                    <i class="fa-brands fa-line"></i> 匯款後私訊 LINE@ 回報 (@504gkpdf)
+                </a>
+            </div>
+        </section>
+
+        <!-- 注意事項與免責聲明 -->
+        <section>
+            <h2><i class="fa-solid fa-triangle-exclamation" style="color: var(--accent);"></i> 注意事項與退費須知</h2>
+            <ul class="notice-list">
+                <li>1. 本課程不得錄音、錄影。</li>
+                <li>2. 本課不提供補課、轉班、旁聽、代上課。</li>
+                <li>3. 報名完成後，匯款完成加入私 LINE（可選擇不加），再請留意。</li>
+                <li>4. 課程開始前一日務必完成繳費，未繳費者恕不提供講義。</li>
+                <li class="refund-note">
+                    <strong>5. 退費須知：</strong><br>
+                    ・開課前 1~3 個工作日退費，退還 80% 費用<br>
+                    ・開通後，恕不退費。
+                </li>
+            </ul>
+
+            <h3 style="margin-top: 30px;">《法律免責聲明》</h3>
+            <div class="disclaimer-box">
+                （此處請填入您的完整《法律免責聲明》內容，例如：本課程僅供技術分析與投資觀念教學交流，不構成任何買賣建議或投資招攬，投資人應獨立判斷並自負投資風險。）
+            </div>
+        </section>
+
         <!-- 師資承諾與報名 -->
         <section style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: white; text-align: center;">
             <h2 style="color: white; border-bottom-color: #334155; justify-content: center;">
@@ -462,7 +666,10 @@
             </div>
 
             <div class="btn-group">
-                <a href="https://line.me/ti/p/@504gkpdf" target="_blank" class="btn btn-primary">
+                <a href="https://reurl.cc/NQZAo5" target="_blank" class="btn btn-primary">
+                    <i class="fa-solid fa-rocket"></i> 立即報名《查大 MTS 主升段系統》
+                </a>
+                <a href="https://line.me/ti/p/@504gkpdf" target="_blank" class="btn btn-line">
                     <i class="fa-brands fa-line"></i> 立即私訊 LINE 報名諮詢 (@504gkpdf)
                 </a>
             </div>
